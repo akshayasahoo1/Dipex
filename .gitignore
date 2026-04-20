@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# ML model (regenerated on first run)
+app/ml/model.joblib
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Uploads / temp files
+uploads/
+*.tmp
